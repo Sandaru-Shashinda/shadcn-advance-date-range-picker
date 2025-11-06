@@ -1,0 +1,12 @@
+src/
+dev/
+node_modules/
+*.log
+.git/
+.DS_Store
+tsconfig.json
+rollup.config.js
+vite.config.ts
+tailwind.config.js
+postcss.config.js
+.gitignore
